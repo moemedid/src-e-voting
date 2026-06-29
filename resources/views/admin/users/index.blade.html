@@ -1,0 +1,48 @@
+@extends('layouts.app')
+
+@section('title', 'Manage Administrators')
+
+@section('content')
+<div class="container">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+        <h1 style="color: #003366; margin: 0;">
+            <i class='bx bx-user-circle'></i> Manage Administrators
+        </h1>
+        <a href="{{ route('admin.users.create') }}" class="btn btn-primary">
+            <i class='bx bx-user-plus'></i> Add New Admin
+        </a>
+    </div>
+
+    <div class="card">
+        @if($admins->count() > 0)
+            <table style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #003366;">
+                        <th style="padding: 1rem; text-align: left;">#</th>
+                        <th style="padding: 1rem; text-align: left;">Name</th>
+                        <th style="padding: 1rem; text-align: left;">Email</th>
+                        <th style="padding: 1rem; text-align: left;">Student ID</th>
+                        <th style="padding: 1rem; text-align: left;">Created At</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach($admins as $index => $admin)
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 1rem;">{{ $admins->firstItem() + $index }}</td>
+                        <td style="padding: 1rem;">{{ $admin->name }}</td>
+                        <td style="padding: 1rem;">{{ $admin->email }}</td>
+                        <td style="padding: 1rem;">{{ $admin->student_id }}</td>
+                        <td style="padding: 1rem;">{{ $admin->created_at->format('M d, Y') }}</td>
+                    </tr>
+                    @endforeach
+                </tbody>
+            </table>
+            <div style="margin-top: 1rem;">
+                {{ $admins->links() }}
+            </div>
+        @else
+            <p style="text-align: center; padding: 2rem; color: #666;">No admin users found.</p>
+        @endif
+    </div>
+</div>
+@endsection

@@ -1,0 +1,336 @@
+/* ============================================
+   MOBILE RESPONSIVE STYLES
+   ============================================ */
+
+/* Tablet Devices (768px - 1024px) */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .candidate-grid {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+    
+    .filter-sidebar {
+        padding: 1rem;
+    }
+    
+    .filter-actions {
+        flex-direction: row;
+    }
+}
+
+/* Mobile Devices (480px - 768px) */
+@media (max-width: 768px) {
+    /* Typography */
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    h2 {
+        font-size: 1.3rem;
+    }
+    
+    h3 {
+        font-size: 1.1rem;
+    }
+    
+    /* Layout */
+    .main-content {
+        padding: 1rem;
+    }
+    
+    .grid-2, .grid-3, .grid-4 {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    /* Cards */
+    .card {
+        padding: 1rem;
+    }
+    
+    .stats-card {
+        padding: 1rem;
+    }
+    
+    .stats-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    /* Candidate Grid */
+    .candidate-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 0.8rem;
+    }
+    
+    .candidate-photo {
+        height: 120px;
+    }
+    
+    .candidate-info {
+        padding: 0.5rem;
+    }
+    
+    .candidate-name {
+        font-size: 0.9rem;
+    }
+    
+    /* Tables - Horizontal Scroll */
+    .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    table {
+        min-width: 600px;
+    }
+    
+    /* Filter Sidebar */
+    .filter-sidebar {
+        margin-bottom: 1rem;
+    }
+    
+    .filter-sidebar form {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .filter-group {
+        margin-bottom: 0.8rem;
+    }
+    
+    .filter-actions {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .filter-actions .btn-filter,
+    .filter-actions .btn-reset {
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Tabs */
+    .tabs-container {
+        flex-wrap: wrap;
+    }
+    
+    .tab-btn {
+        flex: 1;
+        text-align: center;
+        padding: 0.5rem;
+        font-size: 0.85rem;
+    }
+    
+    /* Sort Bar */
+    .sort-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.8rem;
+    }
+    
+    .sort-options {
+        flex-wrap: wrap;
+    }
+    
+    /* Charts */
+    .chart-container {
+        padding: 1rem;
+    }
+    
+    .chart-container canvas {
+        height: 250px !important;
+    }
+    
+    /* Candidate Profile Page */
+    .candidate-profile {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .candidate-photo-large {
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 1rem;
+    }
+    
+    .candidate-info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Election Cards */
+    .election-card {
+        padding: 1rem;
+    }
+    
+    .election-card h3 {
+        font-size: 1rem;
+    }
+    
+    /* Progress Bar */
+    .progress-bar {
+        font-size: 0.8rem;
+    }
+    
+    /* Buttons */
+    .btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+    }
+    
+    .btn-sm {
+        padding: 0.2rem 0.5rem;
+        font-size: 0.75rem;
+    }
+}
+
+/* Small Mobile Devices (320px - 480px) */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.3rem;
+    }
+    
+    h2 {
+        font-size: 1.1rem;
+    }
+    
+    .main-content {
+        padding: 0.8rem;
+    }
+    
+    .card {
+        padding: 0.8rem;
+    }
+    
+    .stats-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .stats-card p {
+        font-size: 0.8rem;
+    }
+    
+    .candidate-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .candidate-photo {
+        height: 180px;
+    }
+    
+    .tab-btn {
+        font-size: 0.75rem;
+        padding: 0.4rem;
+    }
+    
+    .refresh-badge {
+        font-size: 0.7rem;
+        padding: 0.3rem 0.6rem;
+    }
+    
+    .manual-refresh-btn {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.7rem;
+    }
+    
+    .party-legend {
+        gap: 0.5rem;
+    }
+    
+    .legend-item {
+        font-size: 0.7rem;
+    }
+    
+    .color-box {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    .candidate-grid {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+    
+    .stats-cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Touch-friendly improvements */
+@media (max-width: 768px) {
+    button, 
+    .btn,
+    .tab-btn,
+    .sort-btn,
+    .candidate-card,
+    .navbar a {
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    button:active,
+    .btn:active {
+        transform: scale(0.98);
+    }
+    
+    input, 
+    select, 
+    textarea {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+}
+
+/* Hamburger Menu Styles (Optional - for better mobile nav) */
+@media (max-width: 768px) {
+    .nav {
+        position: relative;
+    }
+    
+    .navbar {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 1rem 0;
+    }
+    
+    .navbar.active {
+        display: flex;
+    }
+    
+    .hamburger {
+        display: block;
+        background: transparent;
+        border: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+        color: #003366;
+    }
+    
+    .user-menu {
+        margin-left: 0;
+        padding-left: 0;
+        border-left: none;
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+@media (min-width: 769px) {
+    .hamburger {
+        display: none;
+    }
+    
+    .navbar {
+        display: flex !important;
+    }
+}
